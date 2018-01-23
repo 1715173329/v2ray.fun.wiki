@@ -1,2 +1,3 @@
-欢迎来到v2ray fun维基百科！
-这里收集一些小技巧和常见问题，不定期更新，欢迎各位贡献。
+Welcome to V2ray.fun wiki
+
+Designed by YLWS.
